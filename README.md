@@ -4,6 +4,8 @@
 
 This project focuses on designing and analyzing a **Hospital Management Database System** using SQL. The goal is to manage hospital operations efficiently and extract meaningful insights related to patients, physicians, appointments, treatments, and resource utilization.
 
+---
+
 ## 🎯 Objectives
 
 * Manage structured hospital data using a relational database
@@ -25,6 +27,14 @@ The database consists of multiple interconnected tables, including:
 * **room** → Tracks hospital room availability
 * **undergoes** → Records procedures performed on patients
 * **stay** → Maps patient room allocation (junction table)
+
+📂 **Dataset Availability:**
+The complete dataset is already included in the repository as a **SQL file (`hospital_db.sql`)**, which contains:
+
+* Database schema (CREATE TABLE statements)
+* Sample data (INSERT INTO statements)
+
+This allows the database to be **easily recreated in any SQL environment**.
 
 ---
 
@@ -87,10 +97,16 @@ JOIN room r
 
 ## 🚀 How to Use
 
-1. Import the dataset into your SQL database
-2. Create tables using the provided schema
-3. Run SQL queries to analyze the data
-4. Interpret results to generate insights
+1. Download the `hospital_db.sql` file from the repository
+2. Open MySQL Workbench (or any SQL tool)
+3. Create a new database:
+
+   ```sql
+   CREATE DATABASE hospital_db;
+   USE hospital_db;
+   ```
+4. Import and run the `hospital_db.sql` file
+5. Execute SQL queries to perform analysis
 
 ---
 

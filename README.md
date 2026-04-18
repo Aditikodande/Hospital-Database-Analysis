@@ -126,5 +126,4 @@ JOIN room r
 Data Analyst | Power BI | SQL | Python
 
 📧 [aditikodande9@gmail.com](mailto:aditikodande9@gmail.com)
-🔗 [https://github.com/Aditikodande](https://github.com/Aditikodande)
 🔗 [https://linkedin.com/in/aditi-kodande](https://linkedin.com/in/aditi-kodande)
